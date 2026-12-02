@@ -66,3 +66,9 @@ _No new tasks. See the news items above._
 **News and updates**
 
 - Obsidian Skills 1.2.1 (Nov 20, after that morning's brief) declared the `skills/` folder in the Cursor manifest so the pack loads in Grok Bot, and 1.2.2 (Nov 25) makes Obsidian an official Claude plugin plus two skill tweaks: Headless now asks before a vault's first sync, and Defuddle treats extracted pages as data, not instructions. The existing Marketplace-install and frontmatter-convention rows on the board still cover the work; this is a version note. [1.2.1](https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.1) · [1.2.2](https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.2)
+
+## 2026-12-02
+
+**News and updates**
+
+- node-tar got 18 advisories on Dec 2 ([repo advisories](https://github.com/isaacs/node-tar/security/advisories), e.g. [GHSA-mhqm-9wj8-w7r4](https://github.com/advisories/GHSA-mhqm-9wj8-w7r4)): symlink and hard-link escapes from the extraction folder, PAX header parsing differentials and several denial-of-service bugs, almost all fixed only in tar 8.0.0+ (ESM-only, Node >= 22). plugin/package-lock.json has tar 7.5.23, used only by onnxruntime-node 1.21.0's install step, which asks for tar ^7. News only: the open P2 freeze keeps ONNX Runtime pinned to the lockfile, so revisit tar (override to >=8.0.2 or drop onnxruntime-node from the plugin's install) when that freeze lifts and ORT is bumped.
