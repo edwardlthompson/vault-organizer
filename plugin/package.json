@@ -29,6 +29,6 @@
     "vitest": "^4.1.12"
   },
   "dependencies": {
-    "@huggingface/transformers": "^3.4.2"
+    "@huggingface/transformers": "^4.3.2"
   }
 }
